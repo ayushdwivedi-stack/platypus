@@ -1,5 +1,26 @@
 # Changelog
 
+## [4.11.0](https://github.com/willdady/platypus/compare/v4.10.0...v4.11.0) (2026-12-15)
+
+
+### Features
+
+* **mcp:** OAuth client credentials grant for service accounts ([#2329](https://github.com/willdady/platypus/issues/2329)) ([e61a273](https://github.com/willdady/platypus/commit/e61a273692e49a7090396dea907e16fd0b9207aa))
+
+
+### Bug Fixes
+
+* **backend:** close every Sandbox backend that is opened ([#2379](https://github.com/willdady/platypus/issues/2379)) ([f1771ca](https://github.com/willdady/platypus/commit/f1771ca54be02607b11d549abb277de521f53850))
+* **backend:** degrade failed transforms and cap tool-result images by kind ([#2387](https://github.com/willdady/platypus/issues/2387)) ([3341f27](https://github.com/willdady/platypus/commit/3341f277e9828ec1ed4b6dc70dc5f30262904a88))
+* **backend:** deleting a Chat doesn't stop its live run ([#2372](https://github.com/willdady/platypus/issues/2372)) ([1bc37e9](https://github.com/willdady/platypus/commit/1bc37e917466d4d69c3eb50761c393364e5408df))
+* **backend:** file transfer leaves the connection open ([#2371](https://github.com/willdady/platypus/issues/2371)) ([ddcc12d](https://github.com/willdady/platypus/commit/ddcc12d65f071ca8472261d749c7a83195939b79)), refs [#2362](https://github.com/willdady/platypus/issues/2362)
+* **backend:** persist latest streamed reply and store files once ([#2375](https://github.com/willdady/platypus/issues/2375)) ([53134ce](https://github.com/willdady/platypus/commit/53134ce07e02b72d5072b6a45998301e11dc00e6)), refs [#2361](https://github.com/willdady/platypus/issues/2361)
+* **backend:** preserve concurrent Kanban Card body edits ([#2382](https://github.com/willdady/platypus/issues/2382)) ([354e2f5](https://github.com/willdady/platypus/commit/354e2f5a4d675ce032cf226362bd9353b7bacf7a))
+* **frontend:** carry the Artifact tab, version and Files panel in the URL ([#2381](https://github.com/willdady/platypus/issues/2381)) ([e2edb31](https://github.com/willdady/platypus/commit/e2edb313b157d9cb1d5b1ef179974bd6df1073ff))
+* **frontend:** name the subject in the fetch-error notice title ([#2380](https://github.com/willdady/platypus/issues/2380)) ([1ec85f0](https://github.com/willdady/platypus/commit/1ec85f0e71aef06c367001317da955d8b21ac04d))
+* **frontend:** show the Context window hint as a notice above the prompt input ([#2344](https://github.com/willdady/platypus/issues/2344)) ([a95727e](https://github.com/willdady/platypus/commit/a95727e09a04a5e7855df5b67f4d2adfb7c985af))
+* **frontend:** sidebar Chat list hides fetch errors ([#2370](https://github.com/willdady/platypus/issues/2370)) ([a8916b5](https://github.com/willdady/platypus/commit/a8916b5e5828a90ab8989aca1b5040d2b6a30a8f))
+
 ## [4.10.0](https://github.com/willdady/platypus/compare/v4.9.0...v4.10.0) (2026-12-12)
 
 
